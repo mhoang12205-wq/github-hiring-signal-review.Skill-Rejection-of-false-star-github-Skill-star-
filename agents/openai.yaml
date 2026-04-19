@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Hiring Signal Review"
+  short_description: "Assess whether a repo is credible hiring evidence."
+  default_prompt: "Use $github-hiring-signal-review to assess this candidate repository and produce a hiring review report."
