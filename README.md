@@ -1,4 +1,4 @@
-# GitHub Hiring Signal Review
+# Beyond the Stars
 
 [中文](#中文说明) | [English](#english)
 
@@ -6,7 +6,7 @@ Most GitHub projects are easier to polish than to truly own.
 
 This skill is for the moment when a repository looks impressive, but you still need to answer the harder question: does it really prove engineering ability and real contribution?
 
-`GitHub Hiring Signal Review` turns that vague judgment into a structured review built on public evidence.
+`Beyond the Stars` turns that vague judgment into a structured review built on public evidence.
 
 It is useful for two groups:
 
@@ -96,7 +96,7 @@ Use `$github-hiring-signal-review` to assess this candidate repository and produ
 
 很多 GitHub 项目都能被包装得很好看，但“看起来像样”不等于真的能证明工程能力。
 
-`GitHub Hiring Signal Review` 想解决的，就是这个判断落差。
+`Beyond the Stars` 想解决的，就是这个判断落差。
 
 它把一个本来很容易靠感觉下结论的问题，变成一个基于公开证据的结构化审查流程。
 
