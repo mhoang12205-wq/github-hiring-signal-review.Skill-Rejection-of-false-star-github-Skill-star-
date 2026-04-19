@@ -1,4 +1,4 @@
-\# GitHub Hiring Signal Review
+ GitHub Hiring Signal Review
 
 
 
@@ -142,15 +142,15 @@ Use `$github-hiring-signal-review` to assess this candidate repository and produ
 
 
 
-\## 中文说明
+\ 中文说明
 
 
 
-\### 这个 Skill 是做什么的
+\ 这个 Skill 是做什么的
 
 
 
-GitHub Hiring Signal Review 是一个面向面试官和招聘团队的 Codex skill，用来判断候选人的 GitHub 仓库是否真的能作为“招聘正向信号”。
+GitHub Hiring Signal Review 是一个面向面试官和招聘团队的 Claude code/Codex skill，用来判断候选人的 GitHub 仓库是否真的能作为“招聘正向信号”。
 
 
 
@@ -168,7 +168,7 @@ GitHub Hiring Signal Review 是一个面向面试官和招聘团队的 Codex ski
 
 
 
-\### 输入
+\ 输入
 
 
 
@@ -180,7 +180,7 @@ GitHub Hiring Signal Review 是一个面向面试官和招聘团队的 Codex ski
 
 
 
-\### 输出
+\输出
 
 
 
@@ -204,7 +204,7 @@ GitHub Hiring Signal Review 是一个面向面试官和招聘团队的 Codex ski
 
 
 
-\### 为什么要做它
+\ 为什么要做它
 
 
 
